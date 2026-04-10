@@ -1,8 +1,8 @@
 {
   "dependencies": {
     "@nestjs/common": "^10.0.0",
-    "@nestjs/core": "^10.0.0",
-    "@nestjs/platform-fastify": "^10.0.0",
+    "@nestjs/core": "^11.1.18",
+    "@nestjs/platform-fastify": "^11.1.18",
     "rxjs": "*",
     "@types/node": "*"
   }
